@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="508" viewBox="0 0 860 508" font-family="Georgia, serif">
+<rect width="860" height="508" fill="#f3ead2"/>
+<rect x="0" width="46" height="508" fill="#5b3a2a"/>
+<circle cx="23" cy="70" r="9" fill="#f3ead2" stroke="#3d2718" stroke-width="3"/>
+<circle cx="23" cy="192" r="9" fill="#f3ead2" stroke="#3d2718" stroke-width="3"/>
+<circle cx="23" cy="314" r="9" fill="#f3ead2" stroke="#3d2718" stroke-width="3"/>
+<circle cx="23" cy="436" r="9" fill="#f3ead2" stroke="#3d2718" stroke-width="3"/>
+<text x="70" y="52" font-size="27" font-weight="bold" fill="#3d2718">ARA 592 · Colecionismo — página do álbum</text>
+<text x="70" y="80" font-size="15" font-style="italic" fill="#6b5138">completude por série e valor total informado pelo colecionador (demo fictícia)</text>
+<rect x="70" y="118" width="730" height="82" fill="#ffffff" fill-opacity="0.45" stroke="#b9a888" stroke-dasharray="5 4"/>
+<text x="86" y="144" font-size="18" font-weight="bold" fill="#3d2718">Selos clássicos do Brasil</text>
+<text x="784" y="144" font-size="15" text-anchor="end" fill="#6b5138">4/6 peças · faltam 2</text>
+<rect x="86" y="154" width="560" height="15" fill="#e4d9bd"/>
+<rect x="86" y="154" width="373" height="15" fill="#2e6f5e"/>
+<text x="656" y="167" font-size="14" fill="#2e6f5e">66,7% completa</text>
+<rect x="86" y="176" width="560" height="15" fill="#e4d9bd"/>
+<rect x="86" y="176" width="560" height="15" fill="#b8862b"/>
+<text x="656" y="189" font-size="14" fill="#8a5f14">R$ 17.500,00</text>
+<rect x="70" y="214" width="730" height="82" fill="#ffffff" fill-opacity="0.45" stroke="#b9a888" stroke-dasharray="5 4"/>
+<text x="86" y="240" font-size="18" font-weight="bold" fill="#3d2718">Moedas do Plano Real</text>
+<text x="784" y="240" font-size="15" text-anchor="end" fill="#6b5138">5/7 peças · faltam 2</text>
+<rect x="86" y="250" width="560" height="15" fill="#e4d9bd"/>
+<rect x="86" y="250" width="400" height="15" fill="#2e6f5e"/>
+<text x="656" y="263" font-size="14" fill="#2e6f5e">71,4% completa</text>
+<rect x="86" y="272" width="560" height="15" fill="#e4d9bd"/>
+<rect x="86" y="272" width="2" height="15" fill="#b8862b"/>
+<text x="656" y="285" font-size="14" fill="#8a5f14">R$ 77,50</text>
+<rect x="70" y="310" width="730" height="82" fill="#ffffff" fill-opacity="0.45" stroke="#b9a888" stroke-dasharray="5 4"/>
+<text x="86" y="336" font-size="18" font-weight="bold" fill="#3d2718">Selos comemorativos</text>
+<text x="784" y="336" font-size="15" text-anchor="end" fill="#6b5138">3/4 peças · faltam 1</text>
+<rect x="86" y="346" width="560" height="15" fill="#e4d9bd"/>
+<rect x="86" y="346" width="420" height="15" fill="#2e6f5e"/>
+<text x="656" y="359" font-size="14" fill="#2e6f5e">75,0% completa</text>
+<rect x="86" y="368" width="560" height="15" fill="#e4d9bd"/>
+<rect x="86" y="368" width="4" height="15" fill="#b8862b"/>
+<text x="656" y="381" font-size="14" fill="#8a5f14">R$ 154,00</text>
+<text x="70" y="432" font-size="14" font-style="italic" fill="#6b5138">valores estimados informados pelo usuário — nenhum preço de mercado é inventado ou consultado · 20 peças · 8 extras duplicados</text>
+</svg>
